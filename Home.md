@@ -1,4 +1,4 @@
-1. Introduction to DApps
+1. [Introduction to DApps](#introduction-to-dapps)
 2. Blockchain
   * Ethereum vs. Bitcoin
 2. The Ethereum platform
